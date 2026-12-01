@@ -9,6 +9,14 @@ nav_order: 4
 
 <h2 class="hl-head">Ph.D., Florida International University</h2>
 <div class="hl-grid">
+    <figure class="hl-card">
+    <img src="/assets/img/highlights/phd/naps_2026.png" alt="Paper presentation, NAPS 2026" loading="lazy" onclick="hlOpen(this)">
+    <figcaption><span class="hl-title">Paper presentation, 58th North American Power Symposium (NAPS 2026)</span><span class="hl-sub">Multi-Frequency Dynamic Phasor Modeling for Transient Simulation, Michigan Tech, Houghton, MI</span></figcaption>
+  </figure>
+  <figure class="hl-card">
+    <img src="/assets/img/highlights/phd/naps_2026_2.png" alt="Fall colors after NAPS 2026" loading="lazy" onclick="hlOpen(this)">
+    <figcaption><span class="hl-title">Fall colors after NAPS 2026</span><span class="hl-sub">Upper Peninsula, Michigan</span></figcaption>
+  </figure>
   <figure class="hl-card">
     <img src="/assets/img/highlights/phd/emt_workshop_2025.jpg" alt="EMT Simulation Workshop 2025" loading="lazy" onclick="hlOpen(this)">
     <figcaption><span class="hl-title">EMT Simulation Workshop 2025</span><span class="hl-sub">Oak Ridge National Laboratory</span></figcaption>
